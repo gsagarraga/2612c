@@ -1,0 +1,7 @@
+# Historial · 2612/c
+
+## 2026-12-13 · Documentación de mantenimiento
+
+Base revisada en [57fdaa8](https://github.com/gsagarraga/2612c/commit/57fdaa8f1f799d908f81dd396e0ca5d952b26f70). Se documentaron la estructura, las pruebas sugeridas y los pendientes. Esta entrada inicia el registro y no reconstruye versiones anteriores. Solo se modificó documentación.
+
+[Guía de cambios](AGENTS.md)

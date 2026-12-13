@@ -1,0 +1,15 @@
+# Arquitectura · 2612/c
+
+## Entrada y datos
+
+index.html reúne navegación, estilos, imágenes embebidas y comportamiento de la portada. El pie enlaza a herramientas/index.html.
+
+## Componentes y dependencias
+
+Las carpetas encuestas/ y herramientas/ tienen contenidos separados. Informe_La_Carlota.html es un informe independiente de la portada.
+
+## Verificación de extremo a extremo
+
+Comprobá el menú en pantalla angosta, los enlaces internos, el logo y la navegación al pie. Abrí el informe por su ruta directa.
+
+[Volver al proyecto](README.md)
