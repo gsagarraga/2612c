@@ -12,4 +12,9 @@ Las carpetas encuestas/ y herramientas/ tienen contenidos separados. Informe_La_
 
 Comprobá el menú en pantalla angosta, los enlaces internos, el logo y la navegación al pie. Abrí el informe por su ruta directa.
 
+
+## Pruebas de la actualización
+
+Publicá marca.png junto a index.html. El archivo conserva el PNG original. Probá el logotipo con caché vacía y el menú a 375 px. Las rutas de herramientas, encuestas e informes se mantienen.
+
 [Volver al proyecto](README.md)

@@ -1,6 +1,6 @@
 # Mejoras propuestas · 2612/c
 
-- [ ] Extraer el PNG repetido cuatro veces en la portada y reutilizar un único recurso. Comparar el peso y el aspecto antes y después.
+- [x] Extraer el PNG repetido cuatro veces en la portada y reutilizar un único recurso. Comparar el peso y el aspecto antes y después.
 - [ ] Inventariar los enlaces a informes y comprobar que sigan funcionando al abrirlos directamente.
 
 ## Cómo verificar los resultados

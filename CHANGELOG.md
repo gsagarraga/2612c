@@ -1,5 +1,9 @@
 # Historial · 2612/c
 
+## 2026-12-13 · Marca compartida y menú móvil
+
+La portada reutiliza marca.png en cuatro ubicaciones. El menú comunica su estado, permite cerrar con Escape y mantiene los enlaces ocultos fuera del recorrido de teclado.
+
 ## 2026-12-13 · Web de resultados de Morteros
 
 Se agregó encuestas/morteros/index.html, la web interactiva del estudio de mercado de supermercados en Morteros (300 casos, diciembre de 2026). Es un archivo único con los datos embebidos y la etiqueta noindex; robots.txt ya excluye /encuestas/. No cambia la portada ni la app de campo.
