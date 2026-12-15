@@ -7,3 +7,7 @@ En un proyecto de Claude Chat, consultá [AGENTS.md](AGENTS.md), [ARCHITECTURE.m
 Preservá las rutas de informes y herramientas. Usá ejemplos anonimizados al documentar encuestas y distinguí datos ilustrativos de resultados publicados.
 
 Cuando propongas cambios desde el chat, distinguí el código sugerido de los cambios ya guardados en GitHub. Las tareas de [TODO.md](TODO.md) son propuestas.
+
+## Control de publicación
+
+Ejecutá `python3 tests/sitio.py` antes de integrar cambios. Verifica metadatos, dependencias locales, sintaxis JavaScript y los controles de datos disponibles. Si cambia la interfaz, revisá el teclado y el ancho móvil.

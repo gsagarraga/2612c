@@ -1,5 +1,9 @@
 # Historial · 2612/c
 
+## 2026-12-15 · Portada pública y controles
+
+Se mejoraron la carga inicial, el foco del teclado y los metadatos. Se enlazó el logotipo existente y se agregaron pruebas locales.
+
 ## 2026-12-15 · Navegación móvil
 
 El botón Atrás permite cerrar el menú, el gráfico ampliado y la vista de propuesta sin salir de la página.
