@@ -676,5 +676,62 @@ function close(){lb.classList.remove('on');document.body.style.overflow=''}
 lb.addEventListener('click',function(e){if(e.target!==im)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});})();
 </script>
+<script>
+// Cada nivel visible aporta una entrada temporal. El cierre usa el control de la propia página.
+(() => {
+  const layers = [
+  [
+    "#lb.on",
+    "#lb button"
+  ]
+];
+  const mobile = matchMedia('(pointer: coarse), (max-width: 920px)');
+  const key = '__gsOverlay';
+  let depth = 0, waiting = false;
+  const active = () => layers.filter(([selector]) => document.querySelector(selector));
+  function sync() {
+    if (waiting || (!mobile.matches && !depth)) return;
+    const target = active().length;
+    if (target < depth) {
+      if (history.state?.[key] !== depth) { depth = target; return; }
+      waiting = true;
+      history.go(target - depth);
+      return;
+    }
+    while (depth < target) {
+      history.pushState({...history.state, [key]: depth + 1}, '');
+      depth++;
+    }
+  }
+  window.addEventListener('popstate', event => {
+    const previous = depth;
+    depth = event.state?.[key] || 0;
+    if (!waiting && depth < previous) {
+      const items = active();
+      for (const [,button] of items.slice(depth).reverse()) {
+        document.querySelector(button)?.click();
+      }
+    }
+    waiting = false;
+    // Si Adelante recupera una entrada ya cerrada, no recrear una ventana sin contenido.
+    if (depth > active().length) {
+      depth = active().length;
+      history.replaceState({...history.state,[key]:depth}, '');
+    }
+  });
+  // Los enlaces internos del menú deben conservar el destino elegido.
+  document.addEventListener('click', e => {
+    if (!depth || !e.target.closest('a[href^="#"]')) return;
+    const link = e.target.closest('a[href^="#"]');
+    if (link.target || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    depth = 0;
+    history.replaceState({...history.state,[key]:0}, '');
+  }, true);
+  const observer = new MutationObserver(sync);
+  observer.observe(document.body, {subtree:true,childList:true,attributes:true,
+    attributeFilter:['class','hidden','aria-expanded','open']});
+  sync();
+})();
+</script>
 </body>
 </html>

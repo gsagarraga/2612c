@@ -18,3 +18,7 @@ Comprobá el menú en pantalla angosta, los enlaces internos, el logo y la naveg
 Publicá marca.png junto a index.html. El archivo conserva el PNG original. Probá el logotipo con caché vacía y el menú a 375 px. Las rutas de herramientas, encuestas e informes se mantienen.
 
 [Volver al proyecto](README.md)
+
+## Navegación móvil
+
+El bloque de navegación al final del HTML usa pushState y popstate para cerrar una capa por vez mediante sus controles. Al cambiar esos controles, revisar los selectores de layers y probar el cierre manual y con Atrás.

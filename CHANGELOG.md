@@ -1,5 +1,9 @@
 # Historial · 2612/c
 
+## 2026-12-15 · Navegación móvil
+
+El botón Atrás permite cerrar el menú, el gráfico ampliado y la vista de propuesta sin salir de la página.
+
 ## 2026-12-13 · Marca compartida y menú móvil
 
 La portada reutiliza marca.png en cuatro ubicaciones. El menú comunica su estado, permite cerrar con Escape y mantiene los enlaces ocultos fuera del recorrido de teclado.
