@@ -127,24 +127,28 @@
   .navlinks{display:flex;align-items:center;gap:30px;}
   .navlinks a{font-size:0.94rem;font-weight:500;color:var(--charcoal);opacity:0.8;transition:opacity .15s;}
   .navlinks a:hover{opacity:1;}
+  .navlinks .contact-mobile{display:none;}
   .navcta{display:flex;align-items:center;gap:18px;}
   .menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
   .menu-toggle span{display:block;width:22px;height:2px;background:var(--charcoal);margin:5px 0;transition:.2s;}
 
   @media (max-width:920px){
     .navlinks{
-      position:fixed;inset:62px 0 0 0;background:var(--white);
+      position:fixed;inset:62px 0 auto 0;background:var(--white);
+      max-height:calc(100dvh - 62px);overflow-y:auto;
       flex-direction:column;align-items:flex-start;gap:0;
       padding:10px 32px 24px;
       transform:translateY(-8px);opacity:0;pointer-events:none;
       transition:opacity .2s ease, transform .2s ease;
       border-bottom:1px solid var(--gray-line);
     }
-    .navlinks a{padding:12px 0;width:100%;border-bottom:1px solid var(--gray-line);opacity:1;}
+    .navlinks li{width:100%;}
+    .navlinks a{display:block;padding:12px 0;width:100%;border-bottom:1px solid var(--gray-line);opacity:1;}
     nav:not(.open) .navlinks{visibility:hidden;}
     nav.open .navlinks{transform:translateY(0);opacity:1;pointer-events:auto;}
     .menu-toggle{display:block;}
     .navcta .btn-ghost{display:none;}
+    .navlinks .contact-mobile{display:block;}
   }
 
   /* ---------- HERO ---------- */
@@ -405,6 +409,11 @@
   .hero .doors{display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
   .hero .doors .alt{font-size:0.95rem;font-weight:600;color:var(--gray);margin-left:6px;border-bottom:1px solid var(--gray-line);}
   .hero .doors .alt:hover{color:var(--charcoal);border-color:var(--charcoal);}
+  @media (max-width:540px){
+    .hero .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;}
+    .hero .doors .btn{justify-content:center;text-align:center;padding:12px 4px;font-size:clamp(.84rem,4vw,.98rem);}
+    .hero .doors .alt{grid-column:1/-1;justify-self:center;margin-left:0;}
+  }
   .btn-dark{background:var(--charcoal);color:var(--white);}
   .btn-dark:hover{background:#000;}
 
@@ -543,6 +552,7 @@
       <li><a href="#gestion">Gestión pública</a></li>
       <li><a href="#empresas">Empresas</a></li>
       <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+      <li class="contact-mobile"><a href="#contacto">Contacto</a></li>
     </ul>
     <div class="navcta">
       <a href="#contacto" class="btn btn-ghost" style="padding:10px 20px;font-size:0.9rem;">Contacto</a>
@@ -570,7 +580,7 @@
 <section class="numbers" aria-label="2612/c en números">
   <div class="wrap">
     <div class="num"><span class="big">+10 años</span><span class="small">investigando opinión y consumo en la provincia de Córdoba</span></div>
-    <div class="num"><span class="big">3.500</span><span class="small">encuestas domiciliarias en el último semestre</span></div>
+    <div class="num"><span class="big">Más de 5.000</span> <span class="small">encuestas anuales</span></div>
     <div class="num"><span class="big">A medida</span><span class="small">preguntas, muestra y entrega pensadas para cada caso</span></div>
   </div>
 </section>
